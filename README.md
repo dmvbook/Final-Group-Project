@@ -5,11 +5,11 @@ Team members' emails: SJR169@pitt.edu, BBB59@pitt.edu,
 # Description and links of data sets:
 Source for all: WRPDC
 # Historic stairways:
-Link: https://data.wprdc.org/dataset/city-designated-individual-historic-sites/resource/31cb3dab-56ab-411a-88cb-59f3688470e2 \
+Link: https://data.wprdc.org/dataset/city-steps/resource/43f40ca4-2211-4a12-8b4f-4d052662bb64 \
 Description: 
 
 # Historic Bridges:
-Link: https://data.wprdc.org/dataset/allegheny-county-assets/resource/5c7825d2-6814-40c7-aefe-3d0f3d6f22e7 \
+Link: https://data.wprdc.org/dataset/city-of-pittsburgh-bridges/resource/23f675e5-f745-49c1-8fa0-c5bc35c25184 \
 Description: 
 
 # Public Art:
