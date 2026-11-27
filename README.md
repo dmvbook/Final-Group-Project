@@ -18,4 +18,4 @@ Description: This section of the WPRDC Assets has data on the names and location
 
 
 ## Overview:
-Our project was based on which neighborhood in Pittsburgh is the best for those who enjoy history and exploring the city on foot. We measured each neighborhood based on its historical public art, bridges, and stairways.
+Our project was based on which neighborhood in Pittsburgh is the best for those who enjoy history and exploring the city on foot by measuring historical public art, bridges, and stairways.
