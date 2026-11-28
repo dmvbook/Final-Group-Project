@@ -32,7 +32,7 @@ Stairways: Gets a point for each stairway.
 
 We use the added up score and then calculate the average score across all 90 neighborhoods
 
-Bridge score + Art score + stairs score 
+Bridge score + Art score + stairs score \
 --------------------------------------- = Average
                 90
 
