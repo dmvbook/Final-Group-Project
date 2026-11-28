@@ -38,7 +38,7 @@ Bridge score + Art score + stairs score
 ```
 After calculating the average, we place each neighborhood into different recommendations based on how close it is to the average.
 
-Highly Recommended - Above the average
-Recommended - Meets the Average
-Worth Considering - Below but close to the average
+Highly Recommended - Above the average\
+Recommended - Meets the Average\
+Worth Considering - Below but close to the average\
 Not Recommended - Way below the average
