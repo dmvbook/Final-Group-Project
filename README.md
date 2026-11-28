@@ -35,7 +35,7 @@ We use the added up score and then calculate the average score across all 90 nei
 Bridge score + Art score + stairs score \
 --------------------------------------- = Average\
                 90
-```
+
 After calculating the average, we place each neighborhood into different recommendations based on how close it is to the average.
 
 Highly Recommended - Above the average
