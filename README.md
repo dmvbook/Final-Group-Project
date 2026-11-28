@@ -26,8 +26,8 @@ Description: This dataset has information about the public art around Pittsburgh
 ## Scoring System
 Each neighborhood gets points based on the three categories we selected
 
-Historical Bridges: Gets a point for each bridge built before 1970.
-Public Art: Gets a point for each historical artwork monument, or memorial.
+Historical Bridges: Gets a point for each bridge built before 1970.\
+Public Art: Gets a point for each historical artwork monument, or memorial.\
 Stairways: Gets a point for each stairway.
 
 We use the added up score and then calculate the average score across all 90 neighborhoods
