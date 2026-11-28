@@ -17,11 +17,11 @@ Description: This dataset has information about public stairways throughout Pitt
 
 # Bridges:
 Link: https://data.wprdc.org/dataset/city-of-pittsburgh-bridges/resource/23f675e5-f745-49c1-8fa0-c5bc35c25184 \
-Description: This dataset contains information about bridges throughout Pittsburgh. It includes their construction dates, locations, and nieghborhoods.
+Description: This dataset contains information about bridges throughout Pittsburgh. It includes their construction dates, locations, and neighborhoods.
 
 # Public Art:
 Link: https://data.wprdc.org/dataset/city-of-pittsburgh-public-art/resource/00d74e83-8a23-486e-841b-286e1332a151 \
-Description: This section of the WPRDC Assets has data on the names and locations of various historic public art. There are also coordinates for all sorts of institutions throughout Pittsburgh. 
+Description: This dataset has information about the public art around Pittsburgh. It includes historical monuments, memorials, locations, and neighborhoods. 
 
 ## Scoring System
 Each neighborhood gets points based on the three categories we selected
