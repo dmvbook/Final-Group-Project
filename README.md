@@ -9,7 +9,7 @@ Team members emails - SJR169@pitt.edu, BBB59@pitt.edu,
 Our project was based on which neighborhood in Pittsburgh is the best for those who enjoy history and exploring the city on foot by measuring historical public art, bridges, and stairways.
 
 # Description and links of data sets:
-Source for all: WRPDC
+Source for all: WPRDC
 
 # Stairways:
 Link: https://data.wprdc.org/dataset/city-steps/resource/43f40ca4-2211-4a12-8b4f-4d052662bb64 \
@@ -27,7 +27,7 @@ Description: This dataset has information about the public art around Pittsburgh
 Each neighborhood gets points based on the three categories we selected
 
 Historical Bridges: Gets a point for each bridge built before 1970.\
-Public Art: Gets a point for each historical artwork monument, or memorial.\
+Public Art: Gets a point for each historical artwork, monument, or memorial.\
 Stairways: Gets a point for each stairway.
 
 We use the added up score and then calculate the average score across all 90 neighborhoods
