@@ -3,7 +3,7 @@
 Name - Jupyter\
 Group Number - 4\
 Members - Booker Brown, Samuel Ruano, Judah Scott\
-Team members emails - SJR169@pitt.edu, BBB59@pitt.edu,
+Team members emails - SJR169@pitt.edu, BBB59@pitt.edu, JTS234@pitt.edu
 
 ## Overview:
 Our project was based on which neighborhood in Pittsburgh is the best for those who enjoy history and exploring the city on foot by counting historical public art, bridges, and stairways.
